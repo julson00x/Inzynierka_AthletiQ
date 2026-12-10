@@ -1,0 +1,62 @@
+================================================================================
+PLAN TESTÓW MANUALNYCH I SCENARIUSZY BRZEGOWYCH DLA APLIKACJI ATHLETIQ
+================================================================================
+
+1. TEST PRZEŁĄCZANIA UŻYTKOWNIKÓW (IZOLACJA DANYCH)
+--------------------------------------------------------------------------------
+Kroki:
+1. Zaloguj się na konto `rafal` (hasło: `password123`).
+2. Przejdź do zakładki Profil -> Otwórz Rejestr Kontuzji.
+   * Zweryfikuj, że widnieje aktywny uraz barku ("Uraz stożka rotatorów").
+3. Przejdź do zakładki Trening.
+   * Zweryfikuj, że na samej górze widnieje baner "Aktywna ochrona: Bark (limit obniżony o 0,15)".
+4. Przejdź do Profilu i kliknij "Wyloguj się".
+5. Zaloguj się na konto `diana` (hasło: `dianadiana`).
+6. Przejdź do zakładki Trening i Profil.
+   * Zweryfikuj, że na koncie Diany NIE MA baneru ochrony barku, a w rejestrze kontuzji Diany jest czysto.
+Oczekiwany rezultat: Pełna izolacja danych – zero przecieków między kontami.
+
+
+2. TEST DZIAŁANIA BEZ INTERNETU (OFFLINE-FIRST)
+--------------------------------------------------------------------------------
+Kroki:
+1. Włącz Tryb Samolotowy (Airplane Mode) na telefonie/emulatorze.
+2. Otwórz aplikację AthletiQ.
+3. Przejdź do zakładki Baza Ćwiczeń -> Otwórz dowolne ćwiczenie (np. "Atak na niskim koźle").
+   * Zweryfikuj, że zdjęcie schematu oraz instrukcja ładują się błyskawicznie.
+4. Przejdź do Kalendarza -> Dodaj nowy trening tenisowy na dzisiaj.
+5. Kliknij "Raport Wellness" -> Wypełnij formularz samopoczucia i zapisz.
+Oczekiwany rezultat: Aplikacja działa bez przeszkód, 0 błędów sieciowych.
+
+
+3. TEST EKSTREMALNEGO OBCIĄŻENIA (STREFA ZAGROŻENIA ACWR)
+--------------------------------------------------------------------------------
+Kroki:
+1. Zaloguj się i przejdź do Kalendarza na dzisiejszy dzień.
+2. Kliknij `+ Dodaj aktywność` -> Wybierz `Mecz tenisowy`, czas = 180 min, godzina = 16:00 -> Zapisz.
+3. Odznacz trening jako ukończony -> Wypełnij raport po treningu: RPE = 10 (Maksymalny wysiłek), czas rzeczywisty = 180 min.
+4. Zapisz raport po treningu.
+Oczekiwany rezultat:
+   * Wyliczona dawka wynosi 1800 AU.
+   * Kafelek ACWR zmienia kolor na czerwony, a stan zmienia się na "Strefa zagrożenia" z ostrzeżeniem przed kontuzją.
+
+
+4. TEST BONUSU MENTALNEGO I REGENERACJI
+--------------------------------------------------------------------------------
+Kroki:
+1. W zakładce Medytacje otwórz dowolną sesję (np. "Przedmeczowa Wizualizacja").
+2. Kliknij "Dodaj do kalendarza" -> Wybierz dzisiejszą datę.
+3. W kalendarzu odznacz sesję mentalną jako ukończoną.
+Oczekiwany rezultat:
+   * Sesja mentalna generuje 0 AU obciążenia fizycznego (brak zmęczenia).
+   * Dopuszczalny progi bezpieczeństwa ACWR podnoszą się o +0.03 bonusu regeneracyjnego.
+
+
+5. TEST EDYCJI I USUWANIA TRENINGÓW
+--------------------------------------------------------------------------------
+Kroki:
+1. W kalendarzu kliknij na wcześniej dodany trening.
+2. Zmieniaj czas lub godzinę w arkuszu edycji -> Zapisz.
+3. Kliknij ikonę śmietnika "Usuń trening".
+Oczekiwany rezultat: Trening znika z listy, a obciążenie ACWR przelicza się na nowo.
+================================================================================

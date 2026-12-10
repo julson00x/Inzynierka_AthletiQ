@@ -1,0 +1,49 @@
+================================================================================
+GOTOWE ODPOWIEDZI NA PYTANIA PROMOTORA I RECENZENTA (OBRONA PRACY INŻYNIERSKIEJ)
+================================================================================
+
+PYTANIE 1:
+"Dlaczego baza danych jest lokalna (Room/SQLite) i jak docelowo rozwiązałaby Pani
+ kwestię uwierzytelniania oraz bezpieczeństwa kont użytkowników w wersji komercyjnej?"
+
+
+ODPOWIEDŹ KROK PO KROKU:
+
+1. WYJAŚNIENIE DLA OBECNEJ WERSJI INŻYNIERSKIEJ (MVP / PROTOTYP):
+   -----------------------------------------------------------------------------
+   "Aplikacja została zaprojektowana w oparciu o wzorzec architektoniczny Offline-First / Local-First.
+   Zgodnie z założeniami pracy inżynierskiej, priorytetem było stworzenie pełnego,
+   szybkiego i niezależnego od sieci systemu zbierania wskaźników biometrycznych
+   oraz wyliczania obciążenia treningowego ACWR/EWMA bezpośrednio na urządzeniu.
+   Lokalna baza Room oraz klasa DatabaseSeeder pełnią rolę środowiska testowego
+   (Mock Environment), umożliwiając komisji i użytkownikom natychmiastowe przetestowanie
+   algorytmu dla różnych profili zawodników bez konieczności stawiania serwera."
+
+
+2. PLAN WDROŻENIA PRODUKCYJNEGO (WERSJA KOMERCYJNA / LOCAL-FIRST ZERO-KNOWLEDGE):
+   -----------------------------------------------------------------------------
+   "W pełnej wersji komercyjnej zachowujemy 100% założeń Local-First i prywatności danych.
+   Serwer API będzie odpowiadał wyłącznie za usługę autoryzacji (Decoupled Authentication):
+
+   a) Bezpieczna Autoryzacja (Auth API):
+      Serwer przetrzymuje wyłącznie tożsamość (`username` i jednokierunkowo zahaszowane BCryptem
+      hasło). Serwer NIE przetrzymuje ani nie analizuje wrażliwych danych biometrycznych
+      użytkownika (architektura Zero-Knowledge).
+
+   b) Pełna Autonomia Danych Biometrycznych na Telefonie:
+      Baza danych Room pozostaje jedynym źródłem prawdy (Single Source of Truth) dla historii
+      kontuzji, planów treningowych i porannych raportów samopoczucia. Dzięki temu gracz
+      ma 100% prywatności, a aplikacja działa bez zarzutu na korcie bez dostępu do sieci."
+
+
+================================================================================
+KONCEPCJA ARCHITEKTONICZNA LOCAL-FIRST DO ROZDZIAŁU WSTĘPNEGO / TEORII:
+================================================================================
+"Model Local-First połączony z zewnętrzną autoryzacją (Decoupled Auth) gwarantuje:
+ 1. Prywatność Danych Zdrowotnych (Privacy by Design / GDPR compliant) – dane o urazach
+    i zmęczeniu nigdy nie opuszczają urządzenia zawodnika.
+ 2. Niezawodność i Szybkość (Zero Network Latency) – brak opóźnień sieciowych
+    przy wyliczaniu wykresów i rekomendacji ACWR.
+ 3. Pełną Dostępność na Korcie (Offline Capability) – 100% funkcjonalności treningowej
+    w warunkach braku zasięgu."
+================================================================================

@@ -1,0 +1,31 @@
+/**
+ * Algorytm obliczania obciążenia treningowego (sRPE) oraz wskaźnika ACWR (EWMA)
+ * wraz z modyfikatorami ryzyka kontuzji i subiektywnej oceny samopoczucia (Wellness).
+ *
+ * Podstawy naukowe i bibliografia:
+ * - Blanch, P., & Gabbett, T. J. (2016). Has the athlete trained enough to return to play safely?
+ *   The acute:chronic workload ratio permits clinicians to quantify a player's risk of subsequent injury.
+ *   British Journal of Sports Medicine, 50(8), 471–475.
+ *   (Uzasadnienie dla uwzględniania historii kontuzji oraz niższego obciążenia przewlekłego u amatorów).
+ *
+ * - Foster, C., Florhaug, J. A., Franklin, J., Gottschall, L., Hrovatin, L. A., Parker, S.,
+ *   Doleshal, P., & Dodge, C. (2001). A new approach to monitoring exercise training.
+ *   Journal of Strength and Conditioning Research, 15(1), 109–115.
+ *   (Definicja wzoru sRPE oraz jednostek arbitralnych AU).
+ *
+ * - Gabbett, T. J. (2016). The training—injury prevention paradox: should athletes be training smarter
+ *   and harder? British Journal of Sports Medicine, 50(5), 273–280.
+ *   (Wyznaczenie strefy optymalnej Sweet Spot 0.80–1.30 oraz progu zagrożenia 1.50).
+ *
+ * - Saw, A. E., Main, L. C., & Gastin, P. B. (2016). Monitoring the athlete training response:
+ *   subjective self-reported measures trump commonly used objective measures: a systematic review.
+ *   British Journal of Sports Medicine, 50(5), 281–291.
+ *   (Uzasadnienie dla wykorzystania subiektywnych ankiet Wellness jako alternatywy dla urządzeń wearable).
+ *
+ * - Williams, S., West, S., Cross, M. J., & Stokes, K. A. (2017). Better way to determine
+ *   the acute:chronic workload ratio? British Journal of Sports Medicine, 51(3), 209–210.
+ *   (Wprowadzenie wykładniczo ważonej średniej ruchomej EWMA do wyliczania wskaźnika ACWR).
+ */
+
+Inspiracja obrazem Vincenta van Gogha „Kwitnąca brzoskwinia”
+• Wyjątkowość na obronie: W pracy inżynierskiej możesz uzasadnić ten wybór koncepcją projektowania afektywnego (Emotional Design) – redukcją przebodźcowania i stresu u sportowca poprzez stonowaną, harmonijną paletę barw.

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANFuGxKPhDosMA0GCSqGSIb3DQEBBQUAMHKxCzAJBgNV
+            BAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBW
+            aWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEUMBIG
+            A1UEAxMLQW5kcm9pZCBEMFYwHhcNMDgwODIxMTgyMDUyWhcNMzUwNzA3MTgyMDUy
+            WjByMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMN
+            TW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsTB0Fu
+            ZHJvaWQxFDASBgNVBAMTC0FuZHJvaWQgREVWMIGfMA0GCSqGSIb3DQEBAQUAA4GN
+            ADCBiQKBgQDCBuMKLE6mlo0wFpM7HlskJv1zT51qH967u8o0/98Q96G84l00fM2u
+            3bK77nL/Yw8eF4v870v5uNfQy1x92Jg4o/rL+WJ7bZ+v9w70P8B5+0u5Vf66/8b9
+            0t4bK8d5+3p65f++59v6w4/s79w2v82650w
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANFuGxKPhDosMA0GCSqGSIb3DQEBBQUAMHKxCzAJBgNV
+            BAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBW
+            aWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEUMBIG
+            A1UEAxMLQW5kcm9pZCBEMFYwHhcNMDgwODIxMTgyMDUyWhcNMzUwNzA3MTgyMDUy
+            WjByMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMN
+            TW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsTB0Fu
+            ZHJvaWQxFDASBgNVBAMTC0FuZHJvaWQgREVWMIGfMA0GCSqGSIb3DQEBAQUAA4GN
+            ADCBiQKBgQDCBuMKLE6mlo0wFpM7HlskJv1zT51qH967u8o0/98Q96G84l00fM2u
+            3bK77nL/Yw8eF4v870v5uNfQy1x92Jg4o/rL+WJ7bZ+v9w70P8B5+0u5Vf66/8b9
+            0t4bK8d5+3p65f++59v6w4/s79w2v82650w
+        </item>
+    </string-array>
+</resources>
